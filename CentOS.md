@@ -2,7 +2,7 @@
 
 Clone the repo:
 ```
-git clone https://github.com/afg984/minos
+$ git clone https://github.com/afg984/minos
 ```
 
 In `src/minos_client.cc`, change `127.0.0.1` to the address of the server node:
@@ -13,7 +13,7 @@ In `src/minos_client.cc`, change `127.0.0.1` to the address of the server node:
 
 meson:
 ```
-meson build --prefix /usr --buildtype release
+$ meson build --prefix /usr --buildtype release
 ```
 
 ninja:
