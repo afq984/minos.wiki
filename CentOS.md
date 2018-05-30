@@ -11,18 +11,19 @@ In `src/minos_client.cc`, change `127.0.0.1` to the address of the server node:
 18:  clnt_pcreateerror("127.0.0.1");
 ```
 
-meson:
+meson: in `minos/`
 ```
 $ meson build --prefix /usr --buildtype release
 ```
 
-ninja:
+ninja: in the created `build/`
 ```
 $ ninja-build
 ```
 
 # Install
 
+ninja: in `build/`
 ```
 # ninja-build install
 ```
